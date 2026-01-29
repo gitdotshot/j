@@ -1,0 +1,4 @@
+<Application.Resources>
+    <local:NullToVisibilityConverter x:Key="NullToVisibilityConverter" />
+    <!-- existing brushes -->
+</Application.Resources>
